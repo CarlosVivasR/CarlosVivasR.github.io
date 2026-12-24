@@ -458,8 +458,13 @@ section { padding: 2rem 0; }
   margin-bottom: 0.75rem;
 }
 
-.conference-info p:last-child {
+.conference-info p:not(.conference-title) {
   font-size: 0.9rem;
+}
+
+.conference-award {
+  font-weight: 600;
+  color: var(--dark);
 }
 
 /* Featured conference (image on top, full width) */
