@@ -105,7 +105,7 @@
   <!-- Favicon (emoji-based SVG) -->
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>&#x1F9EC;</text></svg>" />
 
-  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="style.css?v=2026-12-25" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
@@ -122,10 +122,8 @@
       <ul>
         <li><a href="#about">About</a></li>
         <li><a href="#research">Research</a></li>
-        <li><a href="#publications">Publications</a></li>
-        <li><a href="#software">Software</a></li>
-        <li><a href="#conferences">Conferences</a></li>
-        <li><a href="#interests">Beyond</a></li>
+        <li><a href="#publications">Publication</a></li>
+        <li><a href="#conferences">Talks</a></li>
         <li><a href="football/">Football</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
@@ -136,18 +134,12 @@
   <header id="hero">
     <div class="container hero-grid">
       <div class="hero-text">
-        <p class="label">PhD Researcher</p>
+        <p class="label">PhD Researcher in Bioinformatics</p>
         <h1>Carlos Vivas Rodriguez</h1>
-        <p class="subtitle">
-          Computational Biology &amp; Genomics &middot;
-          University College Dublin
-        </p>
-        <p class="hero-desc">
-          I study why some genes can be lost without consequence while others,
-          when mutated, cause severe disease &mdash; focusing on the role of
-          paralogs as buffers of genetic variation in humans.
-        </p>
-        <div class="hero-links">
+        <p class="subtitle">University College Dublin</p>
+        <p class="hero-desc">I study why some genes can be lost with no apparent harm, while losing others causes severe disease. My PhD asks when a duplicate copy of a gene, called a paralog, can make up for the loss.</p>
+<p class="hero-award"><a href="#conferences">Best Oral Presentation Award, VIBE 2026</a>, for &ldquo;Which paralogs can people lose?&rdquo;</p>
+<div class="hero-links">
           <a href="#research" class="btn">Research</a>
           <a href="#contact" class="btn btn-ghost">Get in touch</a>
         </div>
@@ -162,432 +154,125 @@
   <section id="about" class="fade-in">
     <div class="container">
       <h2>About</h2>
-      <div class="about-grid">
-        <div class="about-text">
-          <p>
-            I am a PhD researcher at the <strong>Conway Institute, University
-            College Dublin</strong>, working in the
-            <a href="https://cancerdata.ucd.ie" target="_blank" rel="noopener">UCD Cancer Data Lab</a>
-            under the supervision of
-            <strong>Dr. Colm J. Ryan</strong>. The lab uses large-scale
-            genomic data to study how genetic variation shapes molecular
-            interaction networks, with a particular focus on paralog biology,
-            synthetic lethality, and gene essentiality in cancer. My PhD
-            applies the lab's paralog perspective to human genetics, asking
-            why some genes can be completely lost with no apparent
-            consequence in healthy individuals while others, when mutated,
-            cause severe inherited disease.
-          </p>
-          <p>
-            Before starting my PhD, I completed a Master's in
-            <strong>Bioinformatics and Data Science in Personalised Precision
-            Medicine and Health</strong> at the
-            <strong>Escuela Nacional de Sanidad (ISCIII)</strong>, Madrid,
-            run in partnership with CNIO and the Barcelona Supercomputing
-            Center. As part of the programme I undertook a research
-            internship at the Conway Institute, funded through a grant obtained
-            by <strong>Dr. Joanna Drabinska</strong> within
-            Prof. Siobh&aacute;n McClean's Vaccine and Infection Group. The
-            computational side of the project was co-supervised by
-            Dr. Ryan, and it was during this period &mdash; working at the
-            interface of proteomics, orthology inference, and evolutionary
-            genomics &mdash; that I developed the skills and interests that
-            now define my research.
-          </p>
-          <p>
-            I hold a degree in <strong>Biotechnology</strong> from the
-            <strong>Universidad de Extremadura (UEX)</strong>, where I
-            completed an extracurricular internship at
-            <strong>Systems Biology Ireland</strong> under
-            <strong>Prof. David Gomez Matallanas</strong> &mdash; my first
-            exposure to academic research, and the experience that directed
-            me towards computational biology.
-          </p>
-        </div>
-        <div class="about-facts">
-          <div class="fact">
-            <span class="fact-label">Institution</span>
-            <span>University College Dublin</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Group</span>
-            <span><a href="https://cancerdata.ucd.ie" target="_blank" rel="noopener">UCD Cancer Data Lab</a></span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Supervisor</span>
-            <span>Dr. Colm J. Ryan</span>
-          </div>
-          <div class="fact">
-            <span class="fact-label">Field</span>
-            <span>Computational Biology</span>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+      <div class="about-text">
+<p>I am a PhD researcher in the <a href="https://cancerdata.ucd.ie">UCD Cancer Data Lab</a> at the Conway Institute, University College Dublin, supervised by <strong>Dr Colm J. Ryan</strong>. The lab uses large-scale data to study how genetic variation affects the way genes work together, with a focus on paralogs and cancer. My PhD takes that focus into human genetics.</p>
+<p>Before that, I took a Master's in <strong>Bioinformatics and Data Science</strong> at the Escuela Nacional de Sanidad (ISCIII) in Madrid. It brought me to UCD for a placement with Dr Joanna Drabinska in Prof. Siobh&aacute;n McClean's group, where OrthoGather began.</p>
+<p>My first degree is in <strong>Biotechnology</strong>, from the Universidad de Extremadura. A placement at Systems Biology Ireland with Prof. David Gomez Matallanas was my first experience of research, and it led me to computational biology.</p>
+</div></div>
+</section>
 
   <!-- RESEARCH -->
   <section id="research" class="section-alt fade-in">
     <div class="container">
       <h2>Research</h2>
-      <p class="section-intro">
-        My PhD project investigates paralog compensation in humans &mdash;
-        specifically, why paralogs (duplicated genes) sometimes buffer
-        against gene loss and sometimes fail to do so.
-      </p>
-
       <div class="research-card main-project">
-        <div class="tag">PhD Project &middot; ongoing</div>
-        <h3>Determinants of Paralog Compensation in Humans</h3>
-        <p>
-          Around 70% of human protein-coding genes have a paralog &mdash; a
-          related gene that arose through duplication. These duplicates have
-          long been thought to act as functional backups, yet many genes
-          that cause inherited disease have a paralog that clearly fails to
-          compensate for their loss. My PhD investigates this paradox: when
-          does paralog compensation work, when does it fail, and why?
-        </p>
-        <p>
-          By analysing large sequencing cohorts, I identified more than
-          2,000 genes that are completely knocked out in healthy
-          individuals, and found that paralogs are enriched among them.
-          Tolerance depends strongly on how a paralog arose: whole-genome
-          duplicates are less often lost than small-scale duplicates, and
-          the more similar a whole-genome duplicate is to its partner, the
-          less tolerated its loss and the more likely it is to cause
-          developmental disorders.
-        </p>
-        <p>
-          Building on this, I am integrating population genomics with
-          evolutionary and expression data to define the features that
-          distinguish successful from failed compensation &mdash; with the
-          long-term goal of identifying cases where restoring paralog
-          function could have therapeutic relevance.
-        </p>
-      </div>
-    </div>
-  </section>
+<div class="tag">PhD Project &middot; ongoing</div>
+<h3>When can a duplicate gene make up for a lost one?</h3>
+<p>Around 70% of human protein-coding genes have a paralog, a related gene that arose through duplication. Paralogs have long been thought to act as backups. Yet many genes that cause inherited disease have a paralog that fails to make up for their loss.</p>
+<p>I use large human sequencing cohorts to find genes that some healthy people live without, and study the role their paralogs play. I combine this with evolutionary and expression data to learn what separates the paralogs that work as a backup from those that don't. The long-term goal is to find diseases where boosting a paralog could help.</p>
+<p>Working title of the thesis: <em>Paralog Compensation in Human Health and Disease</em>.</p>
+</div></div>
+</section>
 
   <!-- PUBLICATIONS -->
   <section id="publications" class="fade-in">
     <div class="container">
-      <h2>Publications</h2>
-
-      <div class="pub-entry">
-        <p class="pub-authors">
-          <strong>Vivas-Rodr&iacute;guez, C.</strong>, Matallanas, D.,
-          Ryan, C.J., McClean, S., Dennler, O. &amp; Drabinska, J.
-        </p>
-        <p class="pub-title">
-          OrthoGather: a local platform for orthology-based proteome
-          comparisons and Gene Ontology enrichment
-        </p>
-        <p class="pub-journal">
-          <em>bioRxiv</em> &mdash; Preprint, 2026
-        </p>
-        <div class="pub-badges">
-          <a href="https://doi.org/10.64898/2026.01.30.702851"
-             target="_blank" rel="noopener" class="pub-badge">Preprint</a>
-          <a href="https://github.com/CarlosVivasR/OrthoGather"
-             target="_blank" rel="noopener" class="pub-badge">Code</a>
-          <a href="https://doi.org/10.5281/zenodo.18510910"
-             target="_blank" rel="noopener" class="pub-badge">Zenodo</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- SOFTWARE -->
-  <section id="software" class="section-alt fade-in">
-    <div class="container">
-      <h2>Software</h2>
-
-      <div class="software-card">
-        <div class="software-header">
-          <h3>OrthoGather</h3>
-        </div>
-        <p>
-          A locally hosted web application for comparative proteomic analysis.
-          OrthoGather integrates orthology inference (via OrthoFinder) with
-          Gene Ontology enrichment, enabling cross-species functional
-          comparison without cloud dependency. It leverages annotations from
-          any orthogroup member to bridge gaps in poorly annotated organisms.
-        </p>
-        <div class="software-tech">
-          <span class="tech-tag">Python</span>
-          <span class="tech-tag">Flask</span>
-          <span class="tech-tag">OrthoFinder</span>
-          <span class="tech-tag">GOATOOLS</span>
-          <span class="tech-tag">GPL-3.0</span>
-        </div>
-        <div class="software-links">
-          <a href="https://github.com/CarlosVivasR/OrthoGather"
-             target="_blank" rel="noopener">
-            GitHub &rarr;
-          </a>
-          <a href="https://doi.org/10.5281/zenodo.18510910"
-             target="_blank" rel="noopener">
-            Zenodo &rarr;
-          </a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CONFERENCES -->
+      <h2>Publication &amp; Software</h2>
+<div class="pub-entry" id="software"><div class="tag">Started during my Master's &middot; separate from my PhD</div>
+<h3>OrthoGather</h3>
+<p>OrthoGather compares the proteins of different species and shows which biological functions stand out in an experiment. It is made for researchers who work on poorly annotated organisms, such as many bacteria. It is free and open source, and it runs on your own computer, so your protein lists stay with you. On macOS and Windows it installs without the command line.</p>
+<p class="pub-line"><strong>Vivas-Rodr&iacute;guez, C.</strong>, Matallanas, D., Ryan, C.J., McClean, S., Dennler, O. &amp; Drabinska, J. &ldquo;OrthoGather: a local platform for orthology-based proteome comparisons and Gene Ontology enrichment.&rdquo; <em>bioRxiv</em>, preprint, 2026.</p>
+<div class="pub-badges"><a class="pub-badge" href="https://doi.org/10.64898/2026.01.30.702851" target="_blank" rel="noopener">Preprint</a><a class="pub-badge" href="https://github.com/CarlosVivasR/OrthoGather" target="_blank" rel="noopener">Code</a><a class="pub-badge" href="https://doi.org/10.5281/zenodo.18510910" target="_blank" rel="noopener">Zenodo</a></div>
+</div></div></section>
+<!-- CONFERENCES -->
   <section id="conferences" class="fade-in">
-    <div class="container">
-      <h2>Conferences &amp; Talks</h2>
-      <p class="section-intro">
-        Selected presentations from my PhD research.
-      </p>
-
-      <div class="conference-grid">
-        <div class="conference-card">
-          <div class="conference-img">
-            <img src="images/vibe-2026.jpeg" alt="Carlos receiving the Best Oral Presentation Award certificate at VIBE 2026, Dublin City University" style="object-position: center top;" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Oral Talk &middot; December 2026</div>
-            <h3>VIBE 2026 &mdash; Dublin City University</h3>
-            <p class="conference-title">"Which paralogs can people lose?"</p>
-            <p>
-              A year after a flash talk at VIBE 2025, I returned with a full
-              oral talk on which duplicated genes humans can lose without
-              consequence, and what sets them apart from those whose loss
-              causes inherited disease.
-            </p>
-            <p class="conference-award">Best Oral Presentation Award</p>
-          </div>
-        </div>
-
-        <div class="conference-card">
-          <div class="conference-img conference-img-logo">
-            <img src="images/rdctn-logo.svg" alt="Rare Disease Clinical Trial Network logo" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Poster &middot; November 2026</div>
-            <h3>Rare Disease Research Conference 2026 &mdash; University College Dublin</h3>
-            <p class="conference-title">"Duplication origin shapes paralog compensation in rare developmental disorders"</p>
-            <p>
-              Poster on how natural knockout genes from four large sequencing
-              cohorts reveal that whole-genome and small-scale duplicates
-              follow different buffering logics &mdash; with direct
-              implications for interpreting variants in rare developmental
-              disorders. Organised by the Rare Disease Clinical Trial Network
-              as an associated event of Ireland's Presidency of the Council
-              of the EU.
-            </p>
-          </div>
-        </div>
-
-        <div class="conference-card">
-          <div class="conference-img">
-            <img src="images/el-salvador.jpeg" alt="Carlos giving an invited talk to a full lecture hall at the Faculty of Medicine, Universidad de El Salvador" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Invited Talk &middot; October 2026</div>
-            <h3>Universidad de El Salvador &mdash; Faculty of Medicine, San Salvador</h3>
-            <p>
-              Invited by the Faculty of Medicine of the Universidad de El
-              Salvador (UES) to give a talk to medical students and lecturers
-              on duplicated genes and my PhD research. The visit was also a
-              chance to meet researchers from the Faculty, learn about their
-              work and explore where our research might connect.
-            </p>
-          </div>
-        </div>
-
-        <div class="conference-card">
-          <div class="conference-img">
-            <img src="images/ishg-2026.jpeg" alt="ISHG 2026 Conference artwork, 29th Annual Meeting of the Irish Society of Human Genetics, RCSI Dublin" style="object-position: right top;" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Oral Talk &middot; September 2026</div>
-            <h3>ISHG 2026 &mdash; Irish Society of Human Genetics, RCSI Dublin</h3>
-            <p class="conference-title">"Duplication origin and sequence similarity predict loss-of-function tolerance and inherited-disease association in human paralogs"</p>
-            <p>
-              Selected for a talk in the Basic Science Plenary at the 29th
-              annual meeting of the Irish Society of Human Genetics. I showed
-              how the way a paralog arose, together with how similar it still
-              is to its partner, predicts whether humans tolerate losing a
-              gene and whether that gene is linked to inherited disease.
-            </p>
-          </div>
-        </div>
-
-        <div class="conference-card">
-          <div class="conference-img">
-            <img src="images/genomics-england.jpeg" alt="Carlos presenting his poster at the Genomics England Research Summit 2026, London" style="height: auto; object-fit: contain;" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Poster &middot; June 2026</div>
-            <h3>Genomics England Research Summit 2026 &mdash; London</h3>
-            <p class="conference-title">"Duplication origin shapes paralog compensation in rare developmental disorders"</p>
-            <p>
-              Poster on why losing some genes is harmless while losing
-              others causes severe developmental disorders, and how a
-              paralog's origin shapes that tolerance. Shared with the
-              Genomics England community working in clinical and
-              rare-disease genomics.
-            </p>
-          </div>
-        </div>
-
-        <div class="conference-card">
-          <div class="conference-img">
-            <img src="images/chas.jpeg" alt="Carlos presenting at the CHAS Graduate Research Student Symposium 2026, University College Dublin" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Oral Talk &middot; April 2026</div>
-            <h3>CHAS Symposium 2026 &mdash; University College Dublin</h3>
-            <p class="conference-title">"Duplication origin shapes loss-of-function tolerance in human paralog genes"</p>
-            <p>
-              Why does the same kind of mutation cause severe disease in
-              one gene while passing unnoticed in another? In this talk I
-              argued that part of the answer lies in our paralogs &mdash;
-              and, in particular, in how those duplications first arose.
-              Being selected for an oral talk at the UCD College of Health
-              and Agricultural Sciences symposium was a chance to share
-              the work with researchers well outside my immediate field.
-            </p>
-          </div>
-        </div>
-
-        <div class="conference-card">
-          <div class="conference-img">
-            <img src="images/vibe.jpeg" alt="Carlos presenting at VIBE 2025, Trinity College Dublin" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Flash Talk &middot; December 2025</div>
-            <h3>VIBE 2025 &mdash; Trinity College Dublin</h3>
-            <p class="conference-title">"Natural Knock-Outs of human genes are more frequently observed in genes with paralogs"</p>
-            <p>
-              Talk on how functional compensation between paralogs may
-              contribute to the tolerance of loss-of-function genes in
-              healthy human populations. The conference brought together
-              researchers across genetics, evolutionary biology and
-              bioinformatics.
-            </p>
-          </div>
-        </div>
-
-        <div class="conference-card">
-          <div class="conference-img">
-            <img src="images/icsb.jpeg" alt="Carlos presenting poster at ICSB 2025, Dublin" />
-          </div>
-          <div class="conference-info">
-            <div class="tag">Poster &middot; October 2025</div>
-            <h3>ICSB 2025 &mdash; International Conference on Systems Biology</h3>
-            <p class="conference-title">"Paralogs shape the tolerance of humans to natural knockout genes"</p>
-            <p>
-              Poster exploring how paralog buffering influences the ability
-              of humans to tolerate loss-of-function mutations &mdash; at the
-              intersection of genomics and systems biology. First
-              international conference of my PhD.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
+<div class="container">
+<div class="cv-top"><h2>Talks &amp; Posters</h2><p class="cv-key"><span><i></i>Talk</span><span><i class="poster"></i>Poster</span><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 .9-5.1 4.9 1.3 7L12 17.6 5.7 21l1.3-7L1.9 9.1l7-.9z"/></svg>Award</span></p></div>
+<div class="cv">
+<div class="cv-tabs" role="tablist" aria-label="Talks and posters by date"><span class="cv-line" aria-hidden="true"><i></i></span>
+<button class="cv-tab" role="tab" id="cv-t0" aria-controls="cv-p0" aria-label="October 2025: ICSB 2025, Poster" type="button" data-y="2025"><b>Oct<small style="font-size:1em"> 2025</small></b><span class="cv-dot poster"></span><span class="n">ICSB</span></button>
+<button class="cv-tab" role="tab" id="cv-t1" aria-controls="cv-p1" aria-label="December 2025: VIBE 2025, Flash talk" type="button"><b>Dec<small style="font-size:1em"> 2025</small></b><span class="cv-dot talk"></span><span class="n">VIBE</span></button>
+<button class="cv-tab" role="tab" id="cv-t2" aria-controls="cv-p2" aria-label="April 2026: CHAS Symposium 2026, Speaker" type="button" data-y="2026"><b>Apr<small style="font-size:1em"> 2026</small></b><span class="cv-dot talk"></span><span class="n">CHAS</span></button>
+<button class="cv-tab" role="tab" id="cv-t3" aria-controls="cv-p3" aria-label="June 2026: Genomics England Research Summit 2026, Poster" type="button"><b>Jun<small style="font-size:1em"> 2026</small></b><span class="cv-dot poster"></span><span class="n">Genomics England</span></button>
+<button class="cv-tab" role="tab" id="cv-t4" aria-controls="cv-p4" aria-label="September 2026: ISHG 2026, Speaker" type="button"><b>Sep<small style="font-size:1em"> 2026</small></b><span class="cv-dot talk"></span><span class="n">ISHG</span></button>
+<button class="cv-tab" role="tab" id="cv-t5" aria-controls="cv-p5" aria-label="October 2026: Universidad de El Salvador, Invited speaker" type="button"><b>Oct<small style="font-size:1em"> 2026</small></b><span class="cv-dot talk"></span><span class="n">El Salvador</span></button>
+<button class="cv-tab" role="tab" id="cv-t6" aria-controls="cv-p6" aria-label="November 2026: Rare Disease Research Conference 2026, Poster" type="button"><b>Nov<small style="font-size:1em"> 2026</small></b><span class="cv-dot poster"></span><span class="n">Rare Disease</span></button>
+<button class="cv-tab" role="tab" id="cv-t7" aria-controls="cv-p7" aria-label="December 2026: VIBE 2026, Speaker, Best Oral Presentation Award" type="button"><b>Dec<small style="font-size:1em"> 2026</small></b><span class="cv-dot star"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 1.8l3.1 6.4 7 .9-5.1 4.9 1.3 7L12 17.6 5.7 21l1.3-7L1.9 9.1l7-.9z"/></svg></span><span class="n">VIBE</span></button>
+</div>
+<div class="cv-stage">
+<article class="cv-panel" role="tabpanel" id="cv-p0" aria-labelledby="cv-t0" style="--c:#1f5fbf">
+  <figure class="cv-photo"><img src="images/icsb.jpeg" alt="Carlos with a conference badge next to his poster at ICSB 2025, Dublin" width="960" height="720" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>ICSB 2025</h3><p>International Conference on Systems Biology, Dublin<br>October 2025</p></div>
+    <div class="cv-body"><em>&ldquo;Paralogs shape the tolerance of humans to natural knockout genes&rdquo;</em><p>The first international conference of my PhD.</p></div>
+    <div class="cv-role">Poster</div>
+  </div></div>
+</article>
+<article class="cv-panel" role="tabpanel" id="cv-p1" aria-labelledby="cv-t1" style="--c:#3f6b4f">
+  <figure class="cv-photo"><img src="images/vibe.jpeg" alt="Carlos presenting at VIBE 2025, Trinity College Dublin" width="960" height="720" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>VIBE 2025</h3><p>Trinity College Dublin<br>December 2025</p></div>
+    <div class="cv-body"><em>&ldquo;Natural Knock-Outs of human genes are more frequently observed in genes with paralogs&rdquo;</em><p>A short talk to researchers in genetics, evolutionary biology and bioinformatics.</p></div>
+    <div class="cv-role">Flash talk</div>
+  </div></div>
+</article>
+<article class="cv-panel" role="tabpanel" id="cv-p2" aria-labelledby="cv-t2" style="--c:#9a4a24">
+  <figure class="cv-photo"><img src="images/chas.jpeg" alt="Carlos speaking to the audience at the CHAS Graduate Research Student Symposium 2026" width="960" height="720" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>CHAS Symposium 2026</h3><p>University College Dublin<br>April 2026</p></div>
+    <div class="cv-body"><em>&ldquo;Duplication origin shapes loss-of-function tolerance in human paralog genes&rdquo;</em><p>A chance to share the work with researchers well outside my field.</p></div>
+    <div class="cv-role">Speaker</div>
+  </div></div>
+</article>
+<article class="cv-panel" role="tabpanel" id="cv-p3" aria-labelledby="cv-t3" style="--c:#a81f63">
+  <figure class="cv-photo"><img src="images/genomics-england.jpeg" alt="Carlos in front of his poster at the Genomics England Research Summit 2026, London" width="960" height="720" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>Genomics England Research Summit 2026</h3><p>London<br>June 2026</p></div>
+    <div class="cv-body"><em>&ldquo;Duplication origin shapes paralog compensation in rare developmental disorders&rdquo;</em><p>Shared with people working in clinical and rare-disease genomics.</p></div>
+    <div class="cv-role">Poster</div>
+  </div></div>
+</article>
+<article class="cv-panel" role="tabpanel" id="cv-p4" aria-labelledby="cv-t4" style="--c:#6b3a8f">
+  <figure class="cv-photo"><img src="images/ishg-2026.jpeg" alt="Artwork of the ISHG 2026 conference, RCSI Dublin" width="729" height="565" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>ISHG 2026</h3><p>Irish Society of Human Genetics, RCSI Dublin<br>September 2026</p></div>
+    <div class="cv-body"><em>&ldquo;Duplication origin and sequence similarity predict loss-of-function tolerance and inherited-disease association in human paralogs&rdquo;</em><p>Selected for the Basic Science Plenary at the 29th annual meeting.</p></div>
+    <div class="cv-role">Speaker</div>
+  </div></div>
+</article>
+<article class="cv-panel" role="tabpanel" id="cv-p5" aria-labelledby="cv-t5" style="--c:#1d6a94">
+  <figure class="cv-photo"><img src="images/el-salvador.jpeg" alt="Carlos giving an invited talk to a full lecture hall at the Universidad de El Salvador" width="1000" height="720" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>Universidad de El Salvador</h3><p>Faculty of Medicine, San Salvador<br>October 2026</p></div>
+    <div class="cv-body"><p>Invited by the Faculty of Medicine to talk to students and lecturers about duplicated genes and my PhD, and to meet its researchers.</p></div>
+    <div class="cv-role">Invited speaker</div>
+  </div></div>
+</article>
+<article class="cv-panel" role="tabpanel" id="cv-p6" aria-labelledby="cv-t6" style="--c:#073763">
+  <figure class="cv-photo logo"><img src="images/rdctn-logo.svg" alt="Rare Disease Clinical Trial Network logo" width="1749" height="482" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>Rare Disease Research Conference 2026</h3><p>University College Dublin<br>November 2026</p></div>
+    <div class="cv-body"><em>&ldquo;Duplication origin shapes paralog compensation in rare developmental disorders&rdquo;</em><p>Organised by the Rare Disease Clinical Trial Network.</p></div>
+    <div class="cv-role">Poster</div>
+  </div></div>
+</article>
+<article class="cv-panel" role="tabpanel" id="cv-p7" aria-labelledby="cv-t7" style="--c:#1a2332">
+  <figure class="cv-photo"><img src="images/vibe-2026.jpeg" alt="Carlos receiving the Best Oral Presentation Award certificate at VIBE 2026, Dublin City University" width="800" height="800" style="object-position: 50% 10%" loading="lazy"></figure>
+  <div class="cv-hang"><div class="cv-badge">
+    <div class="cv-head"><h3>VIBE 2026</h3><p>Dublin City University<br>December 2026</p></div>
+    <div class="cv-award">&#9733; Best Oral Presentation Award</div><div class="cv-body"><em>&ldquo;Which paralogs can people lose?&rdquo;</em><p>A year after my flash talk, I came back with a full talk.</p></div>
+    <div class="cv-role">Speaker</div>
+  </div></div>
+</article>
+<button class="cv-arrow cv-prev" type="button" aria-label="Previous"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button class="cv-arrow cv-next" type="button" aria-label="Next"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button>
+</div>
+</div>
+</div>
+</section>
 
   <!-- BEYOND RESEARCH -->
-  <section id="interests" class="section-alt fade-in">
-    <div class="container">
-      <h2>Beyond Research</h2>
-      <p class="section-intro">
-        Outside of my PhD, I am building complementary skills in areas
-        that I find intellectually stimulating and that I believe will
-        shape my future career.
-      </p>
-      <div class="interests-grid">
-        <div class="interest-card">
-          <div class="interest-icon">
-            <svg viewBox="0 0 64 64" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
-              <!-- Brain (left hemisphere) -->
-              <path d="M30 14c-4 0-7 2-8 5-3 0-5 2-5 5 0 1 0 2 1 3-2 1-3 3-3 5s1 4 3 5c-1 2-1 4 1 6 1 2 3 3 5 3 1 2 3 4 6 4V14z"
-                    fill="none" stroke="#2d6a9f" stroke-width="2.2" stroke-linejoin="round"/>
-              <!-- Brain internal fold -->
-              <path d="M24 24c2 1 3 3 3 5M22 36c2 0 4 1 5 3M27 18c-1 2-1 4 0 6"
-                    fill="none" stroke="#2d6a9f" stroke-width="1.4" stroke-linecap="round" opacity="0.7"/>
-              <!-- Vertical divide -->
-              <line x1="30" y1="14" x2="30" y2="50" stroke="#2d6a9f" stroke-width="1.2" opacity="0.4"/>
-              <!-- Circuit lines to right -->
-              <line x1="30" y1="20" x2="44" y2="20" stroke="#2d6a9f" stroke-width="2"/>
-              <circle cx="48" cy="20" r="3" fill="#fafaf8" stroke="#2d6a9f" stroke-width="2"/>
-              <line x1="30" y1="27" x2="50" y2="27" stroke="#2d6a9f" stroke-width="2"/>
-              <circle cx="54" cy="27" r="3" fill="#fafaf8" stroke="#2d6a9f" stroke-width="2"/>
-              <line x1="30" y1="34" x2="46" y2="34" stroke="#2d6a9f" stroke-width="2"/>
-              <circle cx="50" cy="34" r="3" fill="#fafaf8" stroke="#2d6a9f" stroke-width="2"/>
-              <line x1="30" y1="41" x2="52" y2="41" stroke="#2d6a9f" stroke-width="2"/>
-              <circle cx="56" cy="41" r="3" fill="#fafaf8" stroke="#2d6a9f" stroke-width="2"/>
-              <line x1="30" y1="48" x2="44" y2="48" stroke="#2d6a9f" stroke-width="2"/>
-              <circle cx="48" cy="48" r="3" fill="#fafaf8" stroke="#2d6a9f" stroke-width="2"/>
-            </svg>
-          </div>
-          <h3>Machine Learning &amp; Deep Learning</h3>
-          <p>
-            Expanding my analytical toolkit beyond classical statistics
-            into ML and DL &mdash; from scikit-learn to PyTorch and large
-            language models. Particularly interested in their application
-            to biological and genomic data.
-          </p>
-        </div>
-        <div class="interest-card">
-          <div class="interest-icon">
-            <svg viewBox="0 0 64 64" width="48" height="48" xmlns="http://www.w3.org/2000/svg">
-              <!-- Monitor frame -->
-              <rect x="4" y="8" width="40" height="32" rx="2" fill="#eef2f5" stroke="#5a6a7a" stroke-width="1.5"/>
-              <!-- Monitor stand -->
-              <path d="M20 40 L20 46 L28 46 L28 40 Z" fill="#5a6a7a"/>
-              <rect x="14" y="46" width="20" height="2" rx="1" fill="#5a6a7a"/>
-              <!-- Bars -->
-              <rect x="9" y="28" width="6" height="11" fill="#e74c3c"/>
-              <rect x="17" y="22" width="6" height="17" fill="#f39c12"/>
-              <rect x="25" y="16" width="6" height="23" fill="#3498db"/>
-              <!-- Trend line -->
-              <polyline points="12,24 20,18 28,12" fill="none" stroke="#2c3e50" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="12" cy="24" r="2" fill="#e74c3c"/>
-              <circle cx="20" cy="18" r="2" fill="#f39c12"/>
-              <circle cx="28" cy="12" r="2" fill="#3498db"/>
-              <!-- Horizontal text lines -->
-              <line x1="34" y1="14" x2="40" y2="14" stroke="#5a6a7a" stroke-width="1.2" stroke-linecap="round"/>
-              <line x1="34" y1="17" x2="40" y2="17" stroke="#5a6a7a" stroke-width="1.2" stroke-linecap="round"/>
-              <!-- Pie chart -->
-              <circle cx="52" cy="30" r="10" fill="#f1c40f"/>
-              <path d="M52 30 L52 20 A10 10 0 0 1 60.66 25 Z" fill="#e74c3c"/>
-              <path d="M52 30 L60.66 25 A10 10 0 0 1 60 35 Z" fill="#3498db"/>
-            </svg>
-          </div>
-          <h3>Data Science &amp; Visualisation</h3>
-          <p>
-            Building tools and pipelines to extract insight from complex
-            datasets. Interested in reproducible research, clean analysis
-            workflows, and communicating data effectively across domains.
-          </p>
-          <a href="football/" class="project-inline-link">
-            <span class="project-inline-icon">&#x26BD;</span>
-            <span class="project-inline-text">
-              <strong>Football analytics</strong>
-              <span class="project-inline-sub">Match models, player profiling, injury risk &rarr;</span>
-            </span>
-          </a>
-          <!-- WC 2026 Pool card hidden from public homepage (Option D, 2026-05-13).
-               The page itself stays live at /projects/wc2026-pool/ for friends with the direct link. -->
-          <!--
-          <a href="projects/wc2026-pool/index.html" class="project-inline-link" target="_blank" rel="noopener">
-            <span class="project-inline-icon">&#x1F3C6;</span>
-            <span class="project-inline-text">
-              <strong>World Cup 2026 Pool</strong>
-              <span class="project-inline-sub">Private bracket prediction pool &rarr;</span>
-            </span>
-          </a>
-          -->
-        </div>
-      </div>
-    </div>
-  </section>
+  <section id="interests" class="section-alt fade-in"><div class="container"><h2>Outside my PhD</h2>
+<p class="section-intro" style="margin-bottom:0">I analyse football in my spare time. My model for the 2026 World Cup finished level with the bookmakers over all 104 matches, not better. <a href="football/">See the football projects &rarr;</a></p></div></section>
 
   <!-- CONTACT -->
   <section id="contact" class="fade-in">
@@ -625,6 +310,6 @@
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <script src="script.js?v=2026-12-25"></script>
 </body>
 </html>
